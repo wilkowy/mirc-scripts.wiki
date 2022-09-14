@@ -5,7 +5,7 @@ Enhanced op/voice/kick commands.
 Features:
 * supports wildcards in nicks
 * uses fast kick6 and mode5 tricks (penalty points)
-* optimises nick list (does not already opped nick)
+* optimises nick list (does not op already opped nick)
 
 Load to mIRC: `/load -rs massmode.mrc`
 
